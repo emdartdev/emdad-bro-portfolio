@@ -1,0 +1,23 @@
+{
+  "name": "@room/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env src/server.ts",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p .",
+    "test": "vitest run",
+    "build": "node scripts/build.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "11.4.3",
+    "@room/shared": "workspace:*",
+    "@supabase/supabase-js": "2.121.0",
+    "fastify": "5.12.10",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

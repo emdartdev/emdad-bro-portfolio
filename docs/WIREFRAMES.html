@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emdad's Room wireframes</title>
+<style>
+:root{--ink:#22252e;--mid:#767c8c;--line:#aeb4c2;--fill:#e8eaf0;--fill2:#d5d9e3;--paper:#fff;--bg:#f3f4f7;--note:#a8174f;--hot:#fbe3ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,"Noto Sans Bengali",sans-serif}
+main{max-width:1180px;margin:auto;padding:40px 20px 80px}
+h1{font-size:34px;line-height:1.15;margin:0 0 8px}
+h2{font-size:23px;margin:64px 0 4px}
+h3{font-size:16px;margin:0 0 8px}
+p{max-width:70ch;margin:0 0 16px}
+a{color:var(--note)}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;margin-top:24px}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px;margin-top:24px}
+.wide{grid-column:1/-1}
+figure{margin:0;min-width:0}
+ol.n{margin:10px 0 0;padding-left:20px;font-size:14px;color:#4a4f5d}
+ol.n li::marker{color:var(--note);font-weight:700}
+svg{display:block;width:100%;height:auto;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+svg text{font-family:"Segoe UI",system-ui,"Noto Sans Bengali",sans-serif;fill:var(--ink);font-size:13px}
+.s{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
+.f{fill:var(--fill);stroke:var(--line)}
+.g{fill:var(--fill2);stroke:var(--line)}
+.h{fill:var(--hot);stroke:var(--note);stroke-width:1.5}
+.k{fill:var(--ink)}
+.l{fill:none;stroke:var(--line);stroke-width:1.5}
+.x{fill:none;stroke:var(--ink);stroke-width:1.5}
+.m{text-anchor:middle}
+.e{text-anchor:end}
+.b{font-weight:700}
+.t{font-size:18px;font-weight:700}
+.q{fill:#565c6b;font-size:12px}
+.w{fill:#fff}
+svg .d circle{fill:var(--note)}
+svg .d text{fill:#fff;font-size:11px;font-weight:700;text-anchor:middle}
+.scroll{overflow-x:auto}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}.phones{grid-template-columns:repeat(2,minmax(0,1fr))}.scroll svg{min-width:760px}}
+@media(max-width:460px){.phones{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<!-- Shared parts are defined once here and reused with <use>. -->
+<svg width="0" height="0" style="position:absolute;border:0" aria-hidden="true">
+  <defs>
+    <!-- CRT program frame, 560x420. Program area: x30-530, y62-352 -->
+    <g id="crt">
+      <rect class="g" x="0" y="0" width="560" height="420"/>
+      <rect class="s" x="14" y="12" width="532" height="396" rx="24"/>
+      <path class="l" d="M14 54H546M14 360H546"/>
+      <rect class="f" x="34" y="23" width="22" height="20"/>
+      <text class="q" x="420" y="38">sound</text><text class="q" x="466" y="38">full</text><text class="q" x="498" y="38">help</text>
+      <rect class="f" x="34" y="368" width="156" height="28"/><text class="m" x="112" y="387">Emdad OS</text>
+      <rect class="f" x="202" y="368" width="156" height="28"/><text class="m" x="280" y="387">Desk</text>
+      <rect class="f" x="370" y="368" width="156" height="28"/><text class="m" x="448" y="387">Room</text>
+    </g>
+    <!-- Dock, 380x70 -->
+    <g id="dock">
+      <rect class="s" width="380" height="70" rx="16"/>
+      <g class="ic"><rect class="f" x="26" y="10" width="28" height="28"/><rect class="f" x="100" y="10" width="28" height="28"/><rect class="f" x="176" y="10" width="28" height="28"/><rect class="f" x="252" y="10" width="28" height="28"/><rect class="f" x="326" y="10" width="28" height="28"/></g>
+      <text class="m" x="40" y="57">About me</text><text class="m" x="114" y="57">Projects</text><text class="m" x="190" y="57">Arcade</text><text class="m" x="266" y="57">Emdad FM</text><text class="m" x="340" y="57">Contact</text>
+    </g>
+    <!-- Phone CRT frame, 270x540. Program area: x18-252, y168-352 -->
+    <g id="pcrt">
+      <rect class="f" width="270" height="540"/>
+      <text class="q m" x="135" y="58">wall frames stay visible</text>
+      <rect class="g" x="0" y="100" width="270" height="318" rx="14"/>
+      <rect class="s" x="10" y="116" width="250" height="280" rx="16"/>
+      <path class="l" d="M10 154H260M10 356H260"/>
+      <text class="q e" x="248" y="140">sound / help</text>
+      <text class="m q" x="52" y="381">Emdad OS</text><text class="m q" x="135" y="381">Desk</text><text class="m q" x="218" y="381">Room</text>
+      <rect class="g" x="0" y="424" width="270" height="116"/><text class="q m" x="135" y="486">computer case</text>
+    </g>
+  </defs>
+</svg>
+
+<main>
+<h1>Emdad's Room wireframes</h1>
+<p>Layout and behaviour only. Colour, type and artwork are in DESIGN.md. Pink areas are clickable room objects, and numbered dots match the notes under each screen.</p>
+<nav class="toc"><a href="#flow">Site map</a><a href="#room">Room</a><a href="#os">Emdad OS</a><a href="#over">Overlays</a><a href="#phone">Phone</a><a href="#lite">Lite view</a><a href="#admin">Admin</a></nav>
+
+<h2 id="flow">Site map</h2>
+<p>Three camera levels. Esc or Back always moves one step to the left.</p>
+<div class="scroll">
+<svg viewBox="0 0 1120 400" role="img" aria-label="Site map: Room to Desk to Emdad OS to five programs and their sub-screens">
+  <path class="x" d="M150 200H190M330 200H370M510 200H545M545 50V350M545 50H580M545 125H580M545 200H580M545 275H580M545 350H580M720 50H760M720 125H760M900 125H940M720 200H760M720 275H760M720 350H760"/>
+  <rect class="h" x="20" y="170" width="130" height="60"/><text class="m b" x="85" y="196">Room</text><text class="m q" x="85" y="215">/</text>
+  <rect class="h" x="190" y="170" width="140" height="60"/><text class="m b" x="260" y="196">Desk</text><text class="m q" x="260" y="215">/desk</text>
+  <rect class="s" x="370" y="170" width="140" height="60"/><text class="m b" x="440" y="196">Emdad OS</text><text class="m q" x="440" y="215">/os</text>
+  <rect class="s" x="580" y="25" width="140" height="50"/><text class="m b" x="650" y="47">About me</text><text class="m q" x="650" y="64">/about</text>
+  <rect class="s" x="580" y="100" width="140" height="50"/><text class="m b" x="650" y="122">Projects</text><text class="m q" x="650" y="139">/projects</text>
+  <rect class="s" x="580" y="175" width="140" height="50"/><text class="m b" x="650" y="197">Arcade</text><text class="m q" x="650" y="214">/arcade</text>
+  <rect class="s" x="580" y="250" width="140" height="50"/><text class="m b" x="650" y="272">Emdad FM</text><text class="m q" x="650" y="289">/fm</text>
+  <rect class="s" x="580" y="325" width="140" height="50"/><text class="m b" x="650" y="347">Contact</text><text class="m q" x="650" y="364">/contact</text>
+  <rect class="f" x="760" y="25" width="340" height="50"/><text x="776" y="47">Bio, Ventures (5), then venture site</text><text class="q" x="776" y="64">/about/ventures/:slug</text>
+  <rect class="f" x="760" y="100" width="140" height="50"/><text x="776" y="122">6 folders, list</text><text class="q" x="776" y="139">/:category</text>
+  <rect class="f" x="940" y="100" width="160" height="50"/><text x="956" y="122">Detail, gallery</text><text class="q" x="956" y="139">/:category/:slug</text>
+  <rect class="f" x="760" y="175" width="340" height="50"/><text x="776" y="197">3 games, each played on this site</text><text class="q" x="776" y="214">/arcade/:game/play</text>
+  <rect class="f" x="760" y="250" width="340" height="50"/><text x="776" y="272">Stations by language, shareable songs</text><text class="q" x="776" y="289">/fm/:track</text>
+  <rect class="f" x="760" y="325" width="340" height="50"/><text x="776" y="347">Form, WhatsApp, email, socials</text><text class="q" x="776" y="364">message goes to admin</text>
+</svg></div>
+
+<h2 id="room">Room</h2>
+<div class="grid">
+<figure class="wide"><h3>R1. Room view, first screen</h3><div class="scroll">
+<svg viewBox="0 0 1120 700" role="img" aria-label="Room view wireframe">
+  <rect class="f" width="1120" height="700"/>
+  <path class="l" d="M0 440L260 390H1120M260 0V390"/>
+  <rect class="g" x="20" y="130" width="200" height="190"/><text class="m" x="120" y="230">Cloth hanging</text>
+  <path class="g" d="M0 440L300 400L400 640L380 700H0Z"/><text class="m" x="180" y="560">Bed, nakshi-kantha quilt</text>
+  <rect class="s" x="300" y="90" width="280" height="270"/><path class="l" d="M440 90V360M300 225H580"/><text class="m" x="370" y="160">Window, Dhaka</text><text class="m" x="370" y="178">after rain</text>
+  <rect class="f" x="396" y="270" width="88" height="84" stroke-dasharray="4"/><text class="m" x="440" y="308">Neon</text><text class="m" x="440" y="324">doyel</text>
+  <rect class="h" x="620" y="90" width="120" height="150"/><text class="m" x="680" y="170">Frame 1</text>
+  <rect class="h" x="756" y="100" width="100" height="130"/><text class="m" x="806" y="170">Frame 2</text>
+  <rect class="h" x="872" y="96" width="100" height="130"/><text class="m" x="922" y="166">Frame 3</text>
+  <rect class="h" x="988" y="100" width="116" height="130"/><text class="m" x="1046" y="170">Frame 4</text>
+  <path class="s" d="M400 420H1120V570L420 520Z"/><path class="l" d="M430 521V700M640 536V700M430 610H640"/>
+  <rect class="h" x="430" y="370" width="180" height="60"/><text class="m" x="520" y="405">Boombox</text>
+  <rect class="g" x="470" y="446" width="76" height="30"/><text class="m" x="508" y="466">Clock</text>
+  <rect class="h" x="560" y="462" width="80" height="30"/><text class="m" x="600" y="482">Controller</text>
+  <rect class="h" x="668" y="262" width="170" height="126"/><rect class="s" x="686" y="276" width="134" height="92" rx="10"/><text class="m b" x="753" y="318">EMDAD'S</text><text class="m b" x="753" y="336">ROOM</text>
+  <rect class="g" x="660" y="390" width="186" height="50"/><text class="m" x="753" y="420">PC case</text>
+  <rect class="h" x="636" y="306" width="42" height="56"/><text class="m q" x="657" y="332">Emdad</text><text class="m q" x="657" y="347">photo</text>
+  <rect class="h" x="832" y="330" width="48" height="40"/><text class="m q" x="856" y="354">Note</text>
+  <rect class="g" x="664" y="456" width="176" height="34"/><text class="m" x="752" y="478">Keyboard</text>
+  <rect class="g" x="884" y="376" width="76" height="56"/><text class="m" x="922" y="409">Books</text>
+  <rect class="h" x="880" y="440" width="88" height="40"/><text class="m" x="924" y="465">Disk box</text>
+  <path class="h" d="M976 268L1046 246L1064 300L994 322Z"/><text class="m" x="1020" y="290">Lamp</text><path class="x" d="M1056 270L1090 340L1066 450H1036H1096"/>
+  <rect class="g" x="984" y="452" width="40" height="42"/><text class="m q" x="1004" y="477">Tea</text>
+  <rect class="s" x="24" y="22" width="44" height="44"/><text class="t" x="80" y="42">Emdad Hossain</text><text x="80" y="62">Creative Technologist &amp; Forward Deployed Engineer</text>
+  <circle class="s" cx="968" cy="44" r="24"/><text class="m q" x="968" y="48">sound</text><circle class="s" cx="1026" cy="44" r="24"/><text class="m q" x="1026" y="48">full</text><circle class="s" cx="1084" cy="44" r="24"/><text class="m q" x="1084" y="48">?</text>
+  <use href="#dock" x="370" y="610"/>
+  <text class="b" x="24" y="648">DHAKA, BD</text><text class="b" x="24" y="668">13 APR 1997</text>
+  <rect class="s" x="976" y="636" width="120" height="42" rx="21"/><text class="m" x="1036" y="662">Desk view</text>
+  <g class="d"><circle cx="340" cy="36" r="10"/><text x="340" y="40">1</text><circle cx="838" cy="272" r="10"/><text x="838" y="276">2</text><circle cx="986" cy="254" r="10"/><text x="986" y="258">3</text><circle cx="740" cy="94" r="10"/><text x="740" y="98">4</text><circle cx="750" cy="616" r="10"/><text x="750" y="620">5</text><circle cx="1096" cy="636" r="10"/><text x="1096" y="640">6</text></g>
+</svg></div>
+<ol class="n"><li>Name opens About me.</li><li>Monitor opens Emdad OS. Photo opens About, disk box opens Projects, controller opens Arcade, boombox plays FM, note opens Contact.</li><li>Lamp toggles load-shedding.</li><li>Frames show Emdad's photos, set from admin. Clicking one opens the image viewer.</li><li>The dock goes straight to a program in one camera move.</li><li>Moves to Desk view. Drag anywhere to look around.</li></ol></figure>
+
+<figure class="wide"><h3>R2. Desk view</h3><div class="scroll">
+<svg viewBox="0 0 1120 640" role="img" aria-label="Desk view wireframe">
+  <rect class="f" width="1120" height="640"/>
+  <rect class="s" x="0" y="0" width="340" height="330"/><text class="m" x="170" y="190">Window</text>
+  <rect class="h" x="386" y="0" width="230" height="170"/><text class="m" x="500" y="96">Frame 1</text><rect class="h" x="636" y="0" width="170" height="170"/><text class="m" x="720" y="96">Frame 2</text><rect class="h" x="840" y="0" width="110" height="140"/><text class="m" x="895" y="110">Frame 3</text><rect class="h" x="966" y="0" width="154" height="190"/><text class="m" x="1043" y="130">Frame 4</text>
+  <rect class="s" x="0" y="380" width="1120" height="190"/>
+  <rect class="h" x="40" y="330" width="310" height="104"/><text class="m" x="195" y="386">Boombox: level lights follow music</text>
+  <rect class="g" x="170" y="448" width="120" height="44"/><text class="m" x="230" y="475">Local time</text>
+  <rect class="h" x="60" y="506" width="110" height="38"/><text class="m" x="115" y="530">Controller</text>
+  <rect class="h" x="430" y="190" width="260" height="206"/><rect class="s" x="456" y="212" width="208" height="150" rx="14"/><text class="t m" x="560" y="276">EMDAD'S ROOM</text><text class="m" x="560" y="306">&gt; PRESS START</text>
+  <rect class="h" x="392" y="286" width="56" height="78"/><text class="m q" x="420" y="330">photo</text><rect class="h" x="678" y="310" width="64" height="52"/><text class="m q" x="710" y="340">contact</text>
+  <rect class="g" x="424" y="398" width="272" height="72"/><text class="m" x="560" y="440">EMDAD 486</text>
+  <rect class="g" x="376" y="484" width="330" height="54"/><text class="m" x="540" y="516">Keyboard</text>
+  <rect class="g" x="760" y="330" width="120" height="96"/><text class="m" x="820" y="384">Books</text><rect class="h" x="780" y="438" width="104" height="52"/><text class="m" x="832" y="470">PROJECTS</text>
+  <path class="h" d="M830 206L960 170L990 250L862 292Z"/><text class="m" x="910" y="238">Lamp</text><path class="x" d="M974 200L1030 330L1000 470H950H1050"/><rect class="g" x="900" y="446" width="52" height="60"/><text class="m q" x="926" y="480">Tea</text>
+  <rect class="s" x="24" y="22" width="44" height="44"/><text class="t" x="80" y="42">Emdad Hossain</text>
+  <use href="#dock" x="370" y="556"/><rect class="s" x="976" y="580" width="120" height="42" rx="21"/><text class="m" x="1036" y="606">Room view</text>
+</svg></div>
+<ol class="n"><li>The same HUD as R1. Only the bottom-right button text changes.</li><li>Hover or keyboard focus shows a short label such as "Play radio".</li></ol></figure>
+</div>
+
+<h2 id="os">Emdad OS</h2>
+<p>Everything here is drawn on the CRT. The top and bottom bars never move.</p>
+<div class="grid">
+<figure><h3>O1. Program Manager</h3><svg viewBox="0 0 560 420" role="img" aria-label="Program Manager"><use href="#crt"/><text class="t" x="66" y="40">Emdad OS</text>
+<rect class="g" x="50" y="70" width="460" height="28"/><text class="m b" x="280" y="89">PROGRAM MANAGER</text><rect class="l" x="50" y="98" width="460" height="226"/>
+<rect class="h" x="66" y="108" width="132" height="98"/><rect class="f" x="110" y="118" width="44" height="44"/><text class="m b" x="132" y="190">About me</text>
+<rect class="f" x="258" y="118" width="44" height="44"/><text class="m b" x="280" y="190">Projects</text><rect class="f" x="406" y="118" width="44" height="44"/><text class="m b" x="428" y="190">Arcade</text>
+<rect class="f" x="184" y="224" width="44" height="44"/><text class="m b" x="206" y="296">Emdad FM</text><rect class="f" x="332" y="224" width="44" height="44"/><text class="m b" x="354" y="296">Contact</text><text class="m" x="280" y="345">ARROWS + ENTER / CLICK</text></svg>
+<ol class="n"><li>First icon is already selected for keyboard use.</li></ol></figure>
+
+<figure><h3>O2. About me: Bio</h3><svg viewBox="0 0 560 420" role="img" aria-label="About bio"><use href="#crt"/><text class="t" x="66" y="40">About me</text>
+<rect class="g" x="32" y="66" width="180" height="284"/><path class="l" d="M32 66L212 350M212 66L32 350"/><rect class="s" x="72" y="194" width="100" height="26"/><text class="m" x="122" y="212">Portrait</text>
+<rect class="s" x="222" y="66" width="80" height="28"/><text class="m b" x="262" y="85">Bio</text><rect class="f" x="302" y="66" width="110" height="28"/><text class="m" x="357" y="85">Ventures (5)</text>
+<text class="t" x="224" y="122">Emdad Hossain</text><text x="224" y="143">Creative Technologist</text><text x="224" y="161">Forward Deployed Engineer</text><text class="e" x="516" y="143">Dhaka</text><text class="e" x="516" y="161">Bangladesh</text><path class="l" d="M222 172H526"/>
+<text x="224" y="198">I use AI to make things people can</text><text x="224" y="220">see, use and rely on: creative</text><text x="224" y="242">design, video editing, motion</text><text x="224" y="264">graphics, web apps, mobile apps</text><text x="224" y="286">and software for Windows, macOS</text><text x="224" y="308">and Linux...</text>
+<rect class="f" x="506" y="180" width="20" height="170"/><rect class="g" x="506" y="200" width="20" height="50"/></svg>
+<ol class="n"><li>Only the text area scrolls. Portrait and name stay in place.</li></ol></figure>
+
+<figure><h3>O3. About me: Ventures</h3><svg viewBox="0 0 560 420" role="img" aria-label="Ventures list and detail"><use href="#crt"/><text class="t" x="66" y="40">About me</text>
+<rect class="f" x="32" y="66" width="80" height="28"/><text class="m" x="72" y="85">Bio</text><rect class="s" x="112" y="66" width="110" height="28"/><text class="m b" x="167" y="85">Ventures (5)</text>
+<rect class="s" x="32" y="102" width="170" height="248"/><rect class="h" x="32" y="102" width="170" height="44"/><text class="b" x="48" y="129">Bipolar Studio</text><text x="48" y="176">Ekada Studio</text><text x="48" y="223">Creative Coder</text><text x="48" y="270">Tiketo Academy</text><text x="48" y="317">Tiketo Softwares</text>
+<rect class="s" x="202" y="102" width="326" height="248"/><rect class="g" x="214" y="112" width="48" height="48"/><text class="m q" x="238" y="140">Logo</text><text class="t" x="274" y="130">Bipolar Studio</text><text x="274" y="152">Founder &amp; Creative Technologist</text><path class="l" d="M202 170H528"/>
+<text x="216" y="194">Digital agency for small and medium</text><text x="216" y="214">businesses.</text><text class="b" x="216" y="242">Services</text><text x="216" y="262">Websites, apps, marketing, design,</text><text x="216" y="282">AI automation, video editing</text><rect class="k" x="396" y="306" width="118" height="32"/><text class="m b w" x="455" y="327">Visit site</text></svg>
+<ol class="n"><li>Visit site opens a new tab.</li></ol></figure>
+
+<figure><h3>O4. Projects: folders</h3><svg viewBox="0 0 560 420" role="img" aria-label="Six project folders"><use href="#crt"/><text class="t" x="66" y="40">Projects</text>
+<rect class="h" x="44" y="72" width="148" height="126"/><path class="f" d="M88 96h20l6 8h34v40H88z"/><text class="m b" x="118" y="168">App Dev</text><text class="m q" x="118" y="186">4 disks</text>
+<path class="f" d="M250 96h20l6 8h34v40h-60z"/><text class="m b" x="280" y="168">Web Dev</text><text class="m q" x="280" y="186">6 disks</text>
+<path class="f" d="M412 96h20l6 8h34v40h-60z"/><text class="m b" x="442" y="168">Software Dev</text><text class="m q" x="442" y="186">3 disks</text>
+<path class="f" d="M88 236h20l6 8h34v40H88z"/><text class="m b" x="118" y="308">Design Works</text><text class="m q" x="118" y="326">9 disks</text>
+<path class="f" d="M250 236h20l6 8h34v40h-60z"/><text class="m b" x="280" y="308">Video Editing</text><text class="m q" x="280" y="326">5 disks</text>
+<path class="f" d="M412 236h20l6 8h34v40h-60z"/><text class="m b" x="442" y="308">AI Automation</text><text class="m q" x="442" y="326">3 disks</text></svg>
+<ol class="n"><li>Counts here are examples. Real counts come from published projects.</li></ol></figure>
+
+<figure><h3>O5. Projects: list and detail</h3><svg viewBox="0 0 560 420" role="img" aria-label="Project list and detail"><use href="#crt"/><text class="t" x="66" y="40">App Development</text>
+<rect class="s" x="32" y="66" width="164" height="284"/><rect class="f" x="32" y="66" width="164" height="32"/><text x="46" y="87">&lt; All folders</text><rect class="h" x="32" y="98" width="164" height="36"/><text class="b" x="46" y="121">Project one</text><text x="46" y="157">Project two</text><text x="46" y="193">Project three</text><text x="46" y="229">Project four</text>
+<rect class="s" x="196" y="66" width="332" height="284"/><rect class="g" x="196" y="66" width="332" height="52"/><text class="t" x="208" y="88">Project one</text><text x="208" y="108">2026, design and code</text>
+<rect class="f" x="208" y="128" width="96" height="68"/><rect class="f" x="312" y="128" width="96" height="68"/><rect class="f" x="416" y="128" width="96" height="68"/><text class="m q" x="256" y="166">image 1</text><text class="m q" x="360" y="166">image 2</text><text class="m q" x="464" y="166">+5 more</text>
+<text x="208" y="220">What it is, who it is for and what</text><text x="208" y="240">changed because of it.</text><text class="q" x="208" y="266">Tools: React Native, Supabase</text><path class="l" d="M196 304H528"/><rect class="k" x="208" y="312" width="96" height="30"/><text class="m b w" x="256" y="332">Visit</text><rect class="f" x="314" y="312" width="140" height="30"/><text class="m" x="384" y="332">Install: Android</text></svg>
+<ol class="n"><li>Images open in the viewer (V1). Buttons stay visible while text scrolls.</li></ol></figure>
+
+<figure><h3>O6. Arcade</h3><svg viewBox="0 0 560 420" role="img" aria-label="Arcade game selection"><use href="#crt"/><text class="t" x="66" y="40">Arcade</text>
+<rect class="s" x="32" y="66" width="164" height="284"/><rect class="h" x="32" y="66" width="164" height="94"/><rect class="f" x="44" y="90" width="34" height="44"/><text class="b" x="88" y="117">BlockWright</text><rect class="f" x="44" y="184" width="34" height="44"/><text x="88" y="204">Cube &amp;</text><text x="88" y="222">Friends</text><rect class="f" x="44" y="280" width="34" height="44"/><text x="88" y="300">Checkpoint</text><text x="88" y="318">City</text>
+<rect class="g" x="196" y="66" width="332" height="196"/><text class="m" x="362" y="168">Moving game preview</text><rect class="s" x="196" y="262" width="332" height="88"/><text class="t" x="210" y="290">BlockWright</text><text x="210" y="312">Build free, or from a blueprint.</text><text class="q" x="210" y="334">Keyboard, mouse, touch</text><rect class="k" x="414" y="284" width="100" height="42"/><text class="m b w" x="464" y="310">PLAY</text></svg>
+<ol class="n"><li>An unfinished game shows "Coming soon" in place of PLAY.</li></ol></figure>
+
+<figure><h3>O7. Emdad FM</h3><svg viewBox="0 0 560 420" role="img" aria-label="Radio player"><use href="#crt"/><text class="t" x="66" y="40">Emdad FM</text>
+<rect class="h" x="44" y="72" width="90" height="28"/><text class="m b" x="89" y="91">All</text><rect class="f" x="142" y="72" width="90" height="28"/><text class="m" x="187" y="91">Bangla</text><rect class="f" x="240" y="72" width="90" height="28"/><text class="m" x="285" y="91">English</text><rect class="f" x="338" y="72" width="90" height="28"/><text class="m" x="383" y="91">Other</text><path class="x" d="M44 114H516M89 106V122"/>
+<rect class="g" x="44" y="134" width="124" height="124"/><text class="m" x="106" y="200">Cover</text><text x="188" y="156">NOW PLAYING</text><text x="188" y="190" style="font-size:24px;font-weight:700">গানের নাম</text><text x="188" y="216">Emdad Hossain, Bangla</text><text class="q" x="188" y="240">AI-assisted music</text>
+<text x="44" y="288">0:42</text><rect class="f" x="82" y="279" width="396" height="10"/><rect class="k" x="82" y="279" width="98" height="10"/><text x="488" y="288">3:18</text>
+<rect class="f" x="44" y="306" width="90" height="36"/><text class="m" x="89" y="329">Previous</text><rect class="k" x="144" y="306" width="140" height="36"/><text class="m b w" x="214" y="329">Pause</text><rect class="f" x="294" y="306" width="90" height="36"/><text class="m" x="339" y="329">Next</text><rect class="f" x="394" y="306" width="122" height="36"/><text class="m" x="455" y="329">Power off</text></svg>
+<ol class="n"><li>Music continues in other programs and in the room.</li></ol></figure>
+
+<figure><h3>O8. Contact</h3><svg viewBox="0 0 560 420" role="img" aria-label="Contact form"><use href="#crt"/><text class="t" x="66" y="40">Contact</text>
+<text class="b" x="44" y="84">CONNECT 2400</text><text x="160" y="84">Tell me what you want to build.</text>
+<text class="q" x="44" y="108">Name</text><rect class="s" x="44" y="113" width="228" height="30"/><text class="q" x="288" y="108">Email or phone</text><rect class="s" x="288" y="113" width="228" height="30"/>
+<text class="q" x="44" y="162">What is it about?</text><rect class="s" x="44" y="167" width="472" height="30"/><text x="54" y="187">Website or app</text><text class="q" x="44" y="216">Message</text><rect class="s" x="44" y="221" width="472" height="68"/>
+<rect class="k" x="44" y="302" width="150" height="40"/><text class="m b w" x="119" y="327">Send message</text><rect class="f" x="206" y="302" width="96" height="40"/><text class="m" x="254" y="327">WhatsApp</text><rect class="f" x="312" y="302" width="80" height="40"/><text class="m" x="352" y="327">Email</text><rect class="f" x="402" y="302" width="114" height="40"/><text class="m" x="459" y="327">Socials</text></svg>
+<ol class="n"><li>Text fields are real HTML placed over the CRT.</li><li>Sent: "Message received", with the expected reply time. Failed: the text stays, and WhatsApp and Email are highlighted.</li></ol></figure>
+
+<figure><h3>O9. Help</h3><svg viewBox="0 0 560 420" role="img" aria-label="Help"><use href="#crt"/><text class="t" x="66" y="40">Help</text>
+<g><text class="b" x="50" y="92">1 to 5</text><text x="210" y="92">Open a program</text><text class="b" x="50" y="122">Arrows</text><text x="210" y="122">Select or scroll</text><text class="b" x="50" y="152">Enter</text><text x="210" y="152">Open selection</text><text class="b" x="50" y="182">Esc</text><text x="210" y="182">Go back</text><text class="b" x="50" y="212">M / L</text><text x="210" y="212">Sound / lamp</text><text class="b" x="50" y="242">Drag or swipe</text><text x="210" y="242">Look around</text><text class="b" x="50" y="272">Wheel or pinch</text><text x="210" y="272">Scroll text, zoom in the room</text></g>
+<rect class="f" x="50" y="302" width="180" height="38"/><text class="m" x="140" y="326">Open simple view</text></svg></figure>
+
+<figure><h3>O10. Empty and error states</h3><svg viewBox="0 0 560 420" role="img" aria-label="Empty and error states"><use href="#crt"/><text class="t" x="66" y="40">States</text>
+<rect class="s" x="50" y="76" width="460" height="78"/><text class="b" x="66" y="104">Empty folder</text><text x="66" y="130">Disk empty. New work is being copied.</text>
+<rect class="s" x="50" y="166" width="460" height="78"/><text class="b" x="66" y="194">Content did not load</text><text x="66" y="220">Can't read the disk.</text><rect class="f" x="396" y="190" width="98" height="32"/><text class="m" x="445" y="211">Try again</text>
+<rect class="s" x="50" y="256" width="460" height="78"/><text class="b" x="66" y="284">Song did not load</text><text x="66" y="310">No signal on this station.</text><rect class="f" x="396" y="280" width="98" height="32"/><text class="m" x="445" y="301">Next song</text></svg></figure>
+</div>
+
+<h2 id="over">Overlays</h2>
+<p>Normal web elements above the CRT, for sharp images and full-speed games.</p>
+<div class="grid">
+<figure><h3>V1. Image viewer</h3><svg viewBox="0 0 560 380" role="img" aria-label="Image viewer"><rect class="g" width="560" height="380"/><rect class="s" x="24" y="20" width="512" height="340"/><path class="l" d="M24 54H536M24 316H536"/><text class="b" x="38" y="42">Project one, image 2 of 7</text><rect class="f" x="466" y="26" width="58" height="22"/><text class="m" x="495" y="42">Close</text><rect class="f" x="96" y="66" width="368" height="238"/><text class="m" x="280" y="190">Full-resolution image</text><circle class="s" cx="60" cy="186" r="22"/><text class="m" x="60" y="191">&lt;</text><circle class="s" cx="500" cy="186" r="22"/><text class="m" x="500" y="191">&gt;</text><text x="38" y="343">Image description</text><text class="e" x="522" y="343">Zoom out / Fit / Zoom in</text></svg></figure>
+<figure><h3>V2. Game screen, desktop</h3><svg viewBox="0 0 560 380" role="img" aria-label="Game screen"><rect class="g" width="560" height="380"/><rect class="s" x="24" y="20" width="512" height="340" rx="16"/><text class="b" x="44" y="48">Score / mission</text><text class="e" x="516" y="48">Pause / Fullscreen / Quit</text><text class="m" x="280" y="180">Game canvas</text><rect class="f" x="156" y="312" width="248" height="34"/><path class="l" d="M187 312v34M218 312v34M249 312v34M280 312v34M311 312v34M342 312v34M373 312v34"/><text class="m q" x="280" y="304">BlockWright hotbar</text></svg><ol class="n"><li>Before play: loading bar with the controls. Pause menu: Resume, Restart, Sound, Quit.</li></ol></figure>
+</div>
+
+<h2 id="phone">Phone</h2>
+<p>360 to 430 px wide. The OS uses a smaller virtual screen here, so text is larger, and shows one pane at a time.</p>
+<div class="phones">
+<figure><h3>P1. Room</h3><svg viewBox="0 0 270 540" role="img" aria-label="Phone room"><rect class="f" width="270" height="540"/><rect class="s" x="0" y="70" width="90" height="210"/><text class="m" x="45" y="180">Window</text><rect class="h" x="106" y="70" width="104" height="120"/><text class="m" x="158" y="134">Frame 1</text><rect class="h" x="222" y="80" width="48" height="104"/><rect class="s" x="0" y="330" width="270" height="70"/><rect class="h" x="116" y="206" width="110" height="94"/><rect class="s" x="128" y="216" width="86" height="64" rx="8"/><text class="m b" x="171" y="246">EMDAD'S</text><text class="m b" x="171" y="262">ROOM</text><rect class="g" x="110" y="302" width="122" height="38"/><rect class="g" x="88" y="350" width="130" height="24"/><rect class="s" x="12" y="14" width="30" height="30"/><text class="b" x="50" y="28">Emdad Hossain</text><text class="q" x="50" y="43">Creative Technologist</text><circle class="s" cx="206" cy="29" r="17"/><circle class="s" cx="246" cy="29" r="17"/><text class="m q" x="206" y="33">snd</text><text class="m q" x="246" y="33">?</text><text class="b" x="14" y="434">DHAKA, BD</text><text class="b" x="14" y="450">13 APR 1997</text><rect class="s" x="168" y="420" width="90" height="34" rx="17"/><text class="m" x="213" y="442">Desk view</text><rect class="s" x="10" y="466" width="250" height="62" rx="14"/><rect class="f" x="24" y="476" width="24" height="24"/><rect class="f" x="73" y="476" width="24" height="24"/><rect class="f" x="123" y="476" width="24" height="24"/><rect class="f" x="173" y="476" width="24" height="24"/><rect class="f" x="222" y="476" width="24" height="24"/><text class="m q" x="36" y="517">About</text><text class="m q" x="85" y="517">Projects</text><text class="m q" x="135" y="517">Arcade</text><text class="m q" x="185" y="517">FM</text><text class="m q" x="234" y="517">Contact</text></svg></figure>
+<figure><h3>P2. Project folders</h3><svg viewBox="0 0 270 540" role="img" aria-label="Phone project folders"><use href="#pcrt"/><text class="b" x="24" y="140">Projects</text><g><rect class="h" x="18" y="160" width="114" height="58"/><text class="m b" x="75" y="194">App Dev</text><rect class="f" x="138" y="160" width="114" height="58"/><text class="m" x="195" y="194">Web Dev</text><rect class="f" x="18" y="224" width="114" height="58"/><text class="m" x="75" y="258">Software</text><rect class="f" x="138" y="224" width="114" height="58"/><text class="m" x="195" y="258">Design</text><rect class="f" x="18" y="288" width="114" height="58"/><text class="m" x="75" y="322">Video</text><rect class="f" x="138" y="288" width="114" height="58"/><text class="m" x="195" y="322">AI</text></g></svg></figure>
+<figure><h3>P3. Project detail</h3><svg viewBox="0 0 270 540" role="img" aria-label="Phone project detail"><use href="#pcrt"/><text class="b" x="24" y="140">&lt; Back</text><text class="b" x="20" y="176">Project one</text><rect class="f" x="18" y="184" width="234" height="66"/><text class="m q" x="135" y="222">Swipe images, tap to enlarge</text><text x="20" y="272">What it is, who it is for,</text><text x="20" y="290">and what changed...</text><rect class="k" x="18" y="312" width="112" height="36"/><text class="m b w" x="74" y="335">Visit</text><rect class="f" x="138" y="312" width="114" height="36"/><text class="m" x="195" y="335">Install</text></svg><ol class="n"><li>List, then detail, as separate screens.</li></ol></figure>
+<figure><h3>P4. Game, touch</h3><svg viewBox="0 0 270 540" role="img" aria-label="Phone game with touch controls"><rect class="f" width="270" height="540"/><text class="b" x="14" y="32">Score</text><text class="e" x="256" y="32">Pause / Quit</text><text class="m" x="135" y="210">Game canvas</text><text class="m q" x="135" y="232">Swipe here to look</text><circle class="s" cx="64" cy="450" r="44"/><circle class="g" cx="64" cy="450" r="18"/><text class="m q" x="64" y="512">Move</text><circle class="s" cx="216" cy="462" r="28"/><text class="m q" x="216" y="466">Jump</text><circle class="s" cx="166" cy="414" r="24"/><text class="m q" x="166" y="418">Place</text><circle class="s" cx="226" cy="390" r="24"/><text class="m q" x="226" y="394">Break</text></svg><ol class="n"><li>Driving uses steer on the left, gas and brake on the right, and asks for landscape.</li></ol></figure>
+</div>
+
+<h2 id="lite">Lite view</h2>
+<div class="grid"><figure class="wide"><h3>L1. Plain page: no WebGL, slow connection, screen readers, Google</h3><div class="scroll"><svg viewBox="0 0 1120 640" role="img" aria-label="Lite view page"><rect class="s" x="1" y="1" width="1118" height="638"/><text class="b" x="200" y="38">Emdad Hossain</text><text class="e" x="920" y="38">About / Projects / Arcade / Emdad FM / Contact / Enter the room</text><path class="l" d="M0 58H1120"/><rect class="g" x="200" y="76" width="720" height="130"/><text class="m" x="560" y="146">Still picture of the room</text><text x="200" y="244" style="font-size:24px;font-weight:700">Emdad Hossain</text><text x="200" y="268">Creative Technologist &amp; Forward Deployed Engineer</text><rect class="k" x="780" y="226" width="140" height="40"/><text class="m b w" x="850" y="251">Contact me</text><text class="t" x="200" y="314">Ventures</text><rect class="f" x="200" y="328" width="134" height="76"/><rect class="f" x="346" y="328" width="134" height="76"/><rect class="f" x="493" y="328" width="134" height="76"/><rect class="f" x="639" y="328" width="134" height="76"/><rect class="f" x="786" y="328" width="134" height="76"/><text class="m" x="267" y="370">Bipolar Studio</text><text class="m" x="413" y="370">Ekada Studio</text><text class="m" x="560" y="370">Creative Coder</text><text class="m" x="706" y="370">Tiketo Academy</text><text class="m" x="853" y="370">Tiketo Softwares</text><text class="t" x="200" y="450">Projects</text><g><rect class="f" x="200" y="464" width="232" height="66"/><rect class="f" x="444" y="464" width="232" height="66"/><rect class="f" x="688" y="464" width="232" height="66"/><rect class="f" x="200" y="542" width="232" height="66"/><rect class="f" x="444" y="542" width="232" height="66"/><rect class="f" x="688" y="542" width="232" height="66"/><text class="m" x="316" y="501">App Development</text><text class="m" x="560" y="501">Web Development</text><text class="m" x="804" y="501">Software Development</text><text class="m" x="316" y="579">Design Works</text><text class="m" x="560" y="579">Video Editing</text><text class="m" x="804" y="579">AI Automation</text></g></svg></div></figure></div>
+
+<h2 id="admin">Admin</h2>
+<div class="grid">
+<figure><h3>A1. Sign in</h3><svg viewBox="0 0 560 380" role="img" aria-label="Admin sign in"><rect class="f" width="560" height="380"/><rect class="s" x="140" y="40" width="280" height="300"/><text class="t" x="164" y="78">Emdad's Room admin</text><text class="q" x="164" y="110">Email</text><rect class="s" x="164" y="116" width="232" height="34"/><text class="q" x="164" y="172">Password</text><rect class="s" x="164" y="178" width="232" height="34"/><text class="q" x="164" y="234">6-digit code (second step)</text><rect class="s" x="164" y="240" width="232" height="34"/><rect class="k" x="164" y="288" width="232" height="36"/><text class="m b w" x="280" y="311">Sign in</text></svg></figure>
+<figure><h3>A2. Projects list</h3><svg viewBox="0 0 560 380" role="img" aria-label="Admin projects"><rect class="s" x="1" y="1" width="558" height="378"/><path class="l" d="M130 0V380"/><g><text x="18" y="40">Overview</text><rect class="h" x="0" y="54" width="130" height="30"/><text class="b" x="18" y="74">Projects</text><text x="18" y="108">Ventures</text><text x="18" y="142">Arcade</text><text x="18" y="176">Emdad FM</text><text x="18" y="210">Room</text><text x="18" y="244">Messages (2)</text><text x="18" y="278">Settings</text><text x="18" y="354">Sign out</text></g><text class="t" x="150" y="40">Projects</text><rect class="k" x="430" y="18" width="112" height="34"/><text class="m b w" x="486" y="40">New project</text><rect class="f" x="150" y="66" width="392" height="30"/><text x="162" y="86">Folder: All</text><text x="300" y="86">Status: All</text><text class="q" x="150" y="122">Order</text><text class="q" x="200" y="122">Title</text><text class="q" x="350" y="122">Folder</text><text class="q" x="470" y="122">Status</text><path class="l" d="M150 132H542M150 176H542M150 220H542M150 264H542"/><g><text x="156" y="160">::</text><text x="200" y="160">Project one</text><text x="350" y="160">App</text><text x="470" y="160">Published</text><text x="156" y="204">::</text><text x="200" y="204">Project two</text><text x="350" y="204">Web</text><text x="470" y="204">Draft</text><text x="156" y="248">::</text><text x="200" y="248">Project three</text><text x="350" y="248">AI</text><text x="470" y="248">Published</text></g></svg><ol class="n"><li>Drag handles set the order. Arrow buttons do the same by keyboard.</li></ol></figure>
+<figure><h3>A3. Edit project</h3><svg viewBox="0 0 560 420" role="img" aria-label="Admin edit project"><rect class="s" x="1" y="1" width="558" height="418"/><text class="t" x="20" y="36">Edit project</text><text class="q" x="196" y="36">Saved</text><rect class="f" x="336" y="14" width="96" height="34"/><text class="m" x="384" y="36">Preview</text><rect class="k" x="442" y="14" width="100" height="34"/><text class="m b w" x="492" y="36">Publish</text><path class="l" d="M0 60H560"/><text class="q" x="20" y="82">Title</text><rect class="s" x="20" y="88" width="300" height="30"/><text class="q" x="336" y="82">Folder</text><rect class="s" x="336" y="88" width="206" height="30"/><text class="q" x="20" y="138">Description</text><rect class="s" x="20" y="144" width="522" height="58"/><text class="q" x="20" y="222">Images (each needs a description)</text><rect class="f" x="20" y="228" width="96" height="66"/><rect class="f" x="124" y="228" width="96" height="66"/><rect class="s" x="228" y="228" width="140" height="66" stroke-dasharray="5"/><text class="m" x="298" y="266">Drop or choose</text><text class="q" x="20" y="316">Buttons (up to 3)</text><rect class="s" x="20" y="322" width="130" height="30"/><text x="30" y="342">Visit</text><rect class="s" x="158" y="322" width="384" height="30"/><text x="168" y="342">https://</text><rect class="s" x="20" y="374" width="18" height="18"/><text x="48" y="388">I have permission to show this work (needed to publish)</text></svg></figure>
+<figure><h3>A4. Room photos</h3><svg viewBox="0 0 560 420" role="img" aria-label="Admin room photos"><rect class="s" x="1" y="1" width="558" height="418"/><text class="t" x="20" y="36">Room</text><text class="q" x="20" y="58">Choose a frame, then add your photo</text><rect class="f" x="20" y="70" width="330" height="200"/><rect class="g" x="36" y="100" width="54" height="70"/><text class="m q" x="63" y="140">hanging</text><rect class="h" x="150" y="86" width="44" height="60"/><rect class="g" x="200" y="90" width="38" height="52"/><rect class="g" x="244" y="90" width="38" height="52"/><rect class="g" x="288" y="90" width="44" height="52"/><text class="m b" x="172" y="121">1</text><text class="m" x="219" y="121">2</text><text class="m" x="263" y="121">3</text><text class="m" x="310" y="121">4</text><rect class="s" x="180" y="166" width="70" height="54"/><rect class="g" x="162" y="182" width="24" height="30"/><text class="m q" x="185" y="246">Live room preview, lamp on / off</text><text class="b" x="370" y="86">Wall frame 1</text><rect class="f" x="370" y="96" width="172" height="174"/><rect class="x" x="400" y="106" width="112" height="154" stroke-dasharray="5"/><text class="m q" x="456" y="188">Crop</text><text class="q" x="20" y="300">Description for screen readers</text><rect class="s" x="20" y="306" width="522" height="32"/><rect class="f" x="20" y="360" width="130" height="36"/><text class="m" x="85" y="383">Replace photo</text><rect class="k" x="442" y="360" width="100" height="36"/><text class="m b w" x="492" y="383">Save</text></svg></figure>
+<figure><h3>A5. Emdad FM</h3><svg viewBox="0 0 560 330" role="img" aria-label="Admin music"><rect class="s" x="1" y="1" width="558" height="328"/><text class="t" x="20" y="36">Emdad FM</text><rect class="k" x="430" y="14" width="112" height="34"/><text class="m b w" x="486" y="36">Add song</text><path class="l" d="M20 62H542M20 106H542M20 150H542"/><text x="28" y="90">::</text><rect class="f" x="54" y="68" width="32" height="32"/><text x="100" y="90">গানের নাম</text><text x="280" y="90">Bangla</text><text x="370" y="90">3:18</text><text x="460" y="90">Published</text><text x="28" y="134">::</text><rect class="f" x="54" y="112" width="32" height="32"/><text x="100" y="134">Song two</text><text x="280" y="134">English</text><text x="370" y="134">2:54</text><text x="460" y="134">Draft</text><rect class="f" x="20" y="170" width="522" height="136"/><text class="b" x="36" y="196">Add song</text><text x="36" y="224">MP3 or M4A, up to 20 MB</text><text x="290" y="224">Square cover image</text><text x="36" y="252">Title, language</text><rect class="s" x="36" y="270" width="18" height="18"/><text x="64" y="284">My plan allows public and commercial use (needed to publish)</text></svg></figure>
+<figure><h3>A6. Messages</h3><svg viewBox="0 0 560 330" role="img" aria-label="Admin messages"><rect class="s" x="1" y="1" width="558" height="328"/><path class="l" d="M200 0V330"/><rect class="h" x="0" y="0" width="200" height="66"/><text class="b" x="16" y="28">New: sender name</text><text class="q" x="16" y="50">Website or app, today</text><text x="16" y="94">Sender name</text><text class="q" x="16" y="116">AI automation, handled</text><text class="t" x="220" y="36">Sender name</text><text x="220" y="60">email or phone</text><text x="220" y="80">Topic: Website or app</text><path class="l" d="M200 96H560"/><text x="220" y="126">Full message text.</text><rect class="k" x="220" y="280" width="80" height="34"/><text class="m b w" x="260" y="302">Reply</text><rect class="f" x="310" y="280" width="114" height="34"/><text class="m" x="367" y="302">Mark handled</text><rect class="f" x="434" y="280" width="76" height="34"/><text class="m" x="472" y="302">Archive</text></svg><ol class="n"><li>Reply opens the email app or WhatsApp.</li></ol></figure>
+</div>
+</main>
+</body>
+</html>

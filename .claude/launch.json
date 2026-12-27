@@ -1,0 +1,8 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "web", "runtimeExecutable": "pnpm", "runtimeArgs": ["dev:web"], "port": 5173 },
+    { "name": "api", "runtimeExecutable": "pnpm", "runtimeArgs": ["dev:api"], "port": 8787 },
+    { "name": "preview", "runtimeExecutable": "pnpm", "runtimeArgs": ["--filter", "@room/web", "preview"], "port": 4173 }
+  ]
+}

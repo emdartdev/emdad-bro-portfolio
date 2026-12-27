@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-ssr
+*.log
+*.tsbuildinfo
+__pycache__
+test-results
+playwright-report
+.vercel
+
+# Secrets stay on this computer and in the host's settings.
+.env
+.env.*
+!.env.example
+
+# This computer's own settings of Claude Code.
+.claude/settings.local.json
+.claude/*.lock
+
+# Notes of the Supabase tool about this computer.
+supabase/.temp

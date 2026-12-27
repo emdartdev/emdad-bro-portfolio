@@ -1,0 +1,24 @@
+{
+  "about": "Who speaks for whom. Every voice is a ready-made voice of ElevenLabs. 'voice' is the caller inside a game.",
+  "voices": {
+    "jessica": "cgSgspJ2msm6clMCkdW9", "laura": "FGY2WhTYpPnrIDTdsKH5", "alice": "Xb7hH8MSUJpSbSDYk0k2", "liam": "TX3LPaxmHKxFdv7VOQHJ", "charlie": "IKne3meq5aSn9XLyUdCD", "george": "JBFqnCBsd6RMkjVDRZzb", "callum": "N2lVS1w4EtoT3dr4eOWO", "harry": "SOYHLrjzK2X1ezoPC6cr", "will": "bIHbv24MWmeRgasZH58o", "brian": "nPczCjzI2devNBz1zQrb", "daniel": "onwK4e9ZLuTAKqWW03F9", "adam": "pNInz6obpgDQGcFmaJgB", "bill": "pqHfZKP75CvOlQylNhV4",
+    "sarvy": "pjYNJJLEKsDtxxDvshjZ", "asha": "aFykrUNd6jlP0U3oiNFX", "vishal": "3tPG884psuGfOSaHZDRh", "abheet": "C46aDEqLW5u7gTTjGz07",
+    "jahanara": "DCOSBwCoQcrLth8OVv5v", "shapla": "17xaa7Tct3jRPmp2KQ4S", "sharmin": "Dsv7xciwtYFhz0QmcuQl", "habib": "vK5SRcN4hEqPNzagajAj", "tanvir": "AQwO9VJtoBgYu6lkncCV", "nayeem": "EkVSmDPJZfKHtNIhLIkI", "sabbir": "TLwE1OYUyTSnmOedYDK5", "nusrat": "Y73apF7VBIxZDCwVSD19", "farzana": "4udwfiaoVe3bALBpYCxX", "imran": "1gJHvMP90IkZlbDryGoh", "shirin": "LfOfAMiRitn3E5dOWmra", "rafiq": "wdOupkMhLKfKabCThYZQ", "antorjoyi": "bryAGjUvyuKznXufUdjk", "traveller": "DjVXuXK8M1FWUtAPgaDf"
+  },
+  "cast": {
+    "emd-theft-auto": { "tara": "shirin", "joy": "sabbir", "nanu": "jahanara", "bulbul": "traveller", "kaiser": "rafiq", "dilruba": "antorjoyi", "sohrab": "nayeem", "guard": "habib", "radio": "imran" },
+    "highway-hungama": { "voice": "abheet", "egg": "jahanara", "bust": "rafiq", "amma": "farzana", "lalu": "habib", "rocky": "nayeem", "shimu": "sarvy", "sergeant": "rafiq", "zero": "callum", "badhon": "vishal" },
+    "potka-panic": { "voice": "tanvir", "ostad": "tanvir", "mithu": "jessica", "dadu": "bill", "potka": "callum" },
+    "goli-runner": { "tuni": "jessica", "chacha": "habib" },
+    "blockwright": { "voice": "bill", "ostad": "bill", "bacchu": "laura", "gazi": "nayeem", "montu": "sabbir", "nasrin": "nusrat", "rod": "adam" },
+    "cube-friends": { "voice": "liam", "mango": "laura", "jilapi": "sabbir", "lychee": "jessica", "button": "alice", "grey": "will" },
+    "checkpoint-city": { "voice": "shirin", "mukta": "shirin", "shawkat": "adam", "rahman": "habib" },
+    "monsoon-nitro": { "voice": "tanvir", "rashed": "tanvir", "bijli": "shapla" },
+    "rooftop-kings": { "voice": "harry", "rafi": "vishal", "nodi": "nusrat", "jhinuk": "jessica", "dhaki": "sabbir", "chhaya": "shapla", "kalam": "nayeem", "voltage": "adam" },
+    "rickshaw-raptors": { "voice": "habib", "jobbar": "habib", "borhan": "rafiq", "dadu": "bill", "boro": "brian", "fossil": "callum", "bella": "alice" },
+    "steel-delta": { "anika": "asha", "tin": "will", "prohori": "daniel" },
+    "last-island": { "kasem": "imran", "joba": "jessica", "shomser": "brian", "neel": "charlie", "mitali": "farzana", "harun": "tanvir" },
+    "bamboo-fort": { "habib": "habib", "kotwal": "rafiq", "bhola": "sabbir", "dulal": "liam", "minu": "vishal", "king": "brian" },
+    "golden-paddy": { "voice": "laura", "phuli": "laura", "golam": "nayeem", "moti": "habib", "karim": "tanvir", "rahima": "sharmin", "master": "george", "sobuj": "vishal", "nani": "jahanara" }
+  }
+}

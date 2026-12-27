@@ -1,0 +1,27 @@
+{
+  "name": "emdads-room",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "dev:web": "pnpm --filter @room/web dev",
+    "dev:api": "pnpm --filter @room/api dev",
+    "build": "pnpm --filter @room/api --filter @room/web build",
+    "typecheck": "pnpm --parallel -r typecheck",
+    "test": "pnpm --parallel -r test",
+    "test:e2e": "pnpm --filter @room/web test:e2e"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@types/node": "^22.20.8",
+    "meshoptimizer": "1.3.0",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,6 @@
+import * as THREE from 'three';
+const SIGNS = ['চা', 'বিরিয়ানি', 'মিষ্টি', 'বই ঘর', 'রিকশা', 'টেইলার্স', 'ফুচকা', 'স্টুডিও', 'ইলেকট্রনিক্স', 'কাবাব', 'ফুলের দোকান', 'চশমা ঘর'];
+/** Twelve shop signs on one picture. */
+export function signs(): THREE.CanvasTexture { const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const g = c.getContext('2d')!, col = ['#ff3d7f', '#ffd23d', '#35e0c8', '#7d6bff', '#ff7a2f', '#3da2ff']; SIGNS.forEach((s, i) => { const x = (i % 3) * 341, y = Math.floor(i / 3) * 128; g.fillStyle = '#140f2a'; g.fillRect(x, y, 341, 128); g.strokeStyle = g.fillStyle = col[i % 6]!; g.lineWidth = 8; g.strokeRect(x + 8, y + 8, 325, 112); g.font = "600 62px 'Baloo Da 2', 'Noto Sans Bengali', sans-serif"; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x + 170, y + 68, 290); }); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
+/** A flat board showing sign `k`. */
+export function board(k: number, w: number, h: number): THREE.PlaneGeometry { const g = new THREE.PlaneGeometry(w, h), uv = g.getAttribute('uv'); k %= 12; for (let i = 0; i < 4; i++) uv.setXY(i, ((k % 3) + uv.getX(i)) / 3, 1 - (Math.floor(k / 3) + 1 - uv.getY(i)) / 4); return g; }
