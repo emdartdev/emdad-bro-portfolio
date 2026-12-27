@@ -20,11 +20,14 @@ A 3D portfolio. Read `docs/` first: PRD (what), DESIGN (look), ARCHITECTURE (how
 - The CRT picture is drawn at 4× on fast computers (`screen` in `quality.ts`), 3× elsewhere, inside a thin dark margin with rounded corners.
 - The room follows Emdad's later wish for a tidy, minimal middle-class Bangladeshi home instead of the busier room in DESIGN.md: cream walls with a sage lower half, paired cotton curtains (no shutters), a teak and cane bed with an indigo kantha, a bedside money plant and a cane stool. The place and date are Dhaka, Bangladesh, 12 July 2002.
 
+## Hosting
+- The Vercel project's Root Directory is `apps/web`, so `vercel.json` and the function `api/index.js` live there. Vercel's copy of `vercel.json` can lack `headers` during a build: nothing in the build may depend on them.
+
 ## Helpers
 - `?view=flat|lite|room`, `?quality=high|medium|low`, `?test` (exposes `window.__game`).
 - `node e2e/look.ts <path> <out-prefix> <script.js> [w] [h] [touch]` from `apps/web` takes pictures of a running dev server.
 - `node e2e/speed.ts <path> desktop|phone|both` measures how fast the site starts, `node e2e/start.ts - <slug>` a game, both against `npx vite preview`. How it is kept fast: "Loading order" and "How a game starts quickly" in `docs/ARCHITECTURE.md`.
-- `public/boot.js` has its fingerprint in the security headers of `vercel.json`. After changing it, renew the `sha256-` value and restart the preview.
+- `public/boot.js` has its fingerprint in the security headers of `apps/web/vercel.json`. After changing it, renew the `sha256-` value and restart the preview.
 - The room's shapes are `public/room/room.dat`, made by `assets-src/room/pack.mjs` and opened by `room/shape.ts`.
 - There is one admin only; the database refuses a second (`admin_users_only_one`).
 - Room pictures: `assets-src/room` (Blender through Python `bpy`). `all.sh` renders everything; allow about an hour and a half. The computer lives in `computer.py`; after changing only that, `computer.sh` redraws just its part of the room and desk pictures.

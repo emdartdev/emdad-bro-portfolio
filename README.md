@@ -15,7 +15,7 @@ Portfolio of Emdad Hossain: a 2002 Dhaka bedroom in 3D, a working computer (Emda
 5. Add contact details in Settings, photos in Room, then projects, logos and songs.
 
 ## Put it online
-`vercel.json` is ready. In Vercel choose Add New > Project, import this repository, leave every build setting as it is, and add these under Environment Variables before the first deploy:
+`apps/web/vercel.json` is ready. In Vercel choose Add New > Project, import this repository, keep `apps/web` as the Root Directory (Vercel picks it by itself), leave every build setting as it is, and add these under Environment Variables before the first deploy:
 
 | Name | Value |
 |---|---|

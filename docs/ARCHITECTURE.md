@@ -72,6 +72,8 @@ apps/
       admin/
       lib/             API client, quality detection
     scripts/           prerender.ts, check-bundle.ts
+    vercel.json        how Vercel builds and serves the site (Root Directory: apps/web)
+    api/index.js       hands /api on Vercel to the bundled API
     public/room/       optimised room assets
     public/games/      covers, guide pictures, people, .dat models, voices
   api/
